@@ -15,13 +15,13 @@ Vector_QDM_Font=EuroScope
 
 Setup_COOPANS=1
 
-Airspace_P_Flag=UZTR,UZSD
+Airspace_P_Flag=UZTR
 Airspace_ASSR_Type=2
 Airspace_ModeS_Code_VFR=0
 Airspace_ModeS_Code=1000
 Airspace_No_DUPE_Codes=7000
-Airspace_SIGMET_Areas=UZTR,UZSD
-Airspace_NOTAM_Add=UZTR,UZSD
+Airspace_SIGMET_Areas=UZTR
+Airspace_NOTAM_Add=UZTR
 
 AIW=1
 AIW_Type=1
@@ -239,19 +239,9 @@ Setup_LoadView=UZTT_APP
 Setup_ScreenLat=UZTT
 CPDLC_Default=0
 
-[UZTT_R_APP]
-Setup_LoadView=UZTT_R_APP
-Setup_ScreenLat=UZTT
-CPDLC_Default=0
-
 [UZTT_TWR]
 Setup_LoadView=UZTT_TWR
 Setup_ScreenLat=UZTT
-CPDLC_Default=0
-
-[UZSD_CTR]
-Setup_LoadView=UZSD_CTR
-Setup_ScreenLat=UZSD
 CPDLC_Default=0
 
 [UZSS_APP]
